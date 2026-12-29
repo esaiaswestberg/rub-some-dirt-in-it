@@ -3,6 +3,8 @@
   <name>Rub Some Dirt In It</name>
   <author>Esaias Westberg</author>
   <packageId>EsaiasWestberg.RubSomeDirtInIt</packageId>
+  <modVersion>1.0.0</modVersion>
+  <url>https://github.com/esaiaswestberg/rub-some-dirt-in-it</url>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -17,9 +19,22 @@
   <loadAfter>
     <li>brrainz.harmony</li>
   </loadAfter>
-  <description>Scale how strongly thoughts affect mood.
+  <description>Set how hard good and bad thoughts hit your pawns.
 
-The mod settings have two multipliers: one for positive thoughts and one for negative thoughts. Both the values listed in the Needs tab and the pawn's actual mood are changed.
+The mod settings have two sliders, each from 0% to 500%:
+- Positive thought multiplier: scales every mood bonus.
+- Negative thought multiplier: scales every mood penalty.
 
-Both multipliers start at 100%, which is the same as the unmodified game. Safe to add to or remove from an existing save.</description>
+The Needs tab shows the scaled numbers, and they are what the pawn's mood actually uses. Both sliders start at 100%, which is the normal game, so nothing changes until you move them.
+
+Good to know:
+- Applies to every pawn with a mood, including prisoners, guests and raiders.
+- Doesn't change opinions between pawns or the storyteller's mood bonus.
+- Stacked thoughts are scaled as a group, after the game's own stacking reduction.
+- Can be added to or removed from an existing save.
+- RimHUD's mood tooltip is supported.
+
+Requires Harmony.
+
+Source code: https://github.com/esaiaswestberg/rub-some-dirt-in-it</description>
 </ModMetaData>

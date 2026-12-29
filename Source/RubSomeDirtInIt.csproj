@@ -8,6 +8,8 @@
     <Nullable>enable</Nullable>
     <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
     <DebugType>embedded</DebugType>
+    <!-- Keep local folder names out of the published DLL. -->
+    <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <OutputPath>../1.7/Assemblies/</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
