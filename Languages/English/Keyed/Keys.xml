@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RSDII_PositiveMultiplier>Positive thought multiplier: {0}</RSDII_PositiveMultiplier>
+  <RSDII_PositiveMultiplierTip>Mood bonuses in the Needs tab are multiplied by this. 100% is the normal game.</RSDII_PositiveMultiplierTip>
+  <RSDII_NegativeMultiplier>Negative thought multiplier: {0}</RSDII_NegativeMultiplier>
+  <RSDII_NegativeMultiplierTip>Mood penalties in the Needs tab are multiplied by this. 100% is the normal game, and 0% removes the penalties.</RSDII_NegativeMultiplierTip>
+  <RSDII_Reset>Reset to 100%</RSDII_Reset>
+</LanguageData>
